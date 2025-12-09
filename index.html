@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GestPro Enterprise</title>
+    <!-- Tailwind CSS CDN pour le développement rapide -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Styles spécifiques pour l'impression / Export PDF */
+      @media print {
+        @page { margin: 1cm; size: landscape; }
+        body { background-color: white; -webkit-print-color-adjust: exact; }
+        
+        /* Masquer les éléments de navigation et interactifs */
+        aside, header, button, .no-print, input, select { 
+          display: none !important; 
+        }
+        
+        /* Ajuster la zone principale */
+        main { 
+          margin: 0 !important; 
+          padding: 0 !important; 
+          width: 100% !important; 
+          overflow: visible !important;
+        }
+
+        /* Forcer l'affichage des graphiques et couleurs */
+        .bg-white { box-shadow: none !important; border: 1px solid #ddd !important; }
+        
+        /* Ajustement des grilles pour le papier */
+        .grid { display: grid !important; }
+        
+        /* Pied de page d'impression */
+        .print-footer {
+          position: fixed;
+          bottom: 0;
+          width: 100%;
+          text-align: center;
+          font-size: 10px;
+          color: #666;
+          display: block !important;
+        }
+      }
+      
+      .print-footer { display: none; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.31.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "recharts": "https://aistudiocdn.com/recharts@^3.5.1",
+    "vite": "https://aistudiocdn.com/vite@^7.2.6",
+    "@supabase/supabase-js": "https://aistudiocdn.com/@supabase/supabase-js@^2.86.2",
+    "html5-qrcode": "https://aistudiocdn.com/html5-qrcode@^2.3.8",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.1"
+  }
+}
+</script>
+</head>
+  <body class="bg-slate-50 text-slate-900">
+    <div id="root"></div>
+    <div class="print-footer">Généré par GestPro Enterprise - Document Confidentiel</div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

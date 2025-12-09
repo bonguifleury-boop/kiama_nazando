@@ -1,0 +1,7 @@
+{
+  "name": "GestPro Enterprise",
+  "description": "Système de gestion d'entreprise complet intégrant des espaces de travail dédiés pour les rôles Admin, Caisse et Gestock, propulsé par Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
